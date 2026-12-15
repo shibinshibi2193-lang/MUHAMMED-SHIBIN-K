@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07080a"/>
+      <stop offset="50%" stop-color="#111318"/>
+      <stop offset="100%" stop-color="#060709"/>
+    </linearGradient>
+    <radialGradient id="spot" cx="55%" cy="42%" r="55%">
+      <stop offset="0%" stop-color="#e84c22" stop-opacity="0.28"/>
+      <stop offset="45%" stop-color="#d89b52" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#07080a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="beam" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.75" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.06"/></feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bg)"/>
+  <rect width="1200" height="750" fill="url(#spot)"/>
+
+  <!-- Volumetric architectural light shafts -->
+  <polygon points="180,0 420,0 820,750 470,750" fill="url(#beam)"/>
+  <polygon points="540,0 680,0 1050,750 860,750" fill="url(#beam)" opacity="0.55"/>
+
+  <!-- Architectural campus geometry -->
+  <g stroke="#ffffff" stroke-opacity="0.09" stroke-width="1" fill="none">
+    <line x1="100" y1="120" x2="1100" y2="120"/>
+    <line x1="100" y1="630" x2="1100" y2="630"/>
+    <rect x="210" y="180" width="240" height="390"/>
+    <rect x="490" y="180" width="240" height="390"/>
+    <rect x="770" y="180" width="220" height="390"/>
+  </g>
+
+  <!-- Central kinetic aperture & focal frame -->
+  <circle cx="600" cy="375" r="145" fill="none" stroke="#ffffff" stroke-opacity="0.25" stroke-width="1" stroke-dasharray="4 8"/>
+  <circle cx="600" cy="375" r="95" fill="none" stroke="#e84c22" stroke-opacity="0.7" stroke-width="1.5"/>
+  <circle cx="600" cy="375" r="6" fill="#e84c22"/>
+
+  <!-- Letterbox cinema bars -->
+  <rect x="0" y="0" width="1200" height="68" fill="#040405"/>
+  <rect x="0" y="682" width="1200" height="68" fill="#040405"/>
+
+  <!-- Camera viewfinder ticks -->
+  <g stroke="#ffffff" stroke-opacity="0.55" stroke-width="1.5" fill="none">
+    <polyline points="80,145 80,115 110,115"/>
+    <polyline points="1120,145 1120,115 1090,115"/>
+    <polyline points="80,605 80,635 110,635"/>
+    <polyline points="1120,605 1120,635 1090,635"/>
+  </g>
+
+  <!-- HUD Metadata -->
+  <circle cx="96" cy="36" r="5" fill="#e84c22"/>
+  <text x="114" y="41" fill="#ffffff" fill-opacity="0.85" font-family="monospace" font-size="15" letter-spacing="3">REC  00:01:18:14  //  24FPS  //  COMMERCIAL REEL</text>
+  <text x="1120" y="41" text-anchor="end" fill="#ffffff" fill-opacity="0.5" font-family="monospace" font-size="14" letter-spacing="2">INSTITUTE CAMPAIGN</text>
+
+  <!-- Bottom waveform & display title -->
+  <g fill="#ffffff" fill-opacity="0.45">
+    <rect x="80" y="710" width="3" height="14"/><rect x="90" y="704" width="3" height="26"/>
+    <rect x="100" y="708" width="3" height="18"/><rect x="110" y="700" width="3" height="34"/>
+    <rect x="120" y="706" width="3" height="22"/><rect x="130" y="711" width="3" height="12"/>
+    <rect x="140" y="702" width="3" height="30"/><rect x="150" y="709" width="3" height="16"/>
+  </g>
+  <text x="1120" y="720" text-anchor="end" fill="#ffffff" fill-opacity="0.65" font-family="sans-serif" font-weight="600" font-size="15" letter-spacing="5">STORYBOARD &amp; DIRECTION</text>
+
+  <rect width="1200" height="750" filter="url(#grain)"/>
+</svg>

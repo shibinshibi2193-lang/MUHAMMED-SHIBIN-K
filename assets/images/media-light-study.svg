@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" width="900" height="900">
+  <defs>
+    <radialGradient id="void" cx="50%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#15151a"/>
+      <stop offset="100%" stop-color="#040406"/>
+    </radialGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.32"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.2"/>
+    </linearGradient>
+    <linearGradient id="rayWhite" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="rayOrange" x1="0" y1="0" x2="1" y2="0.4">
+      <stop offset="0%" stop-color="#e84c22" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#e84c22" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="rayAmber" x1="0" y1="0" x2="1" y2="0.2">
+      <stop offset="0%" stop-color="#ffaa4d" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#ffaa4d" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="rayCyan" x1="0" y1="0" x2="1" y2="0.6">
+      <stop offset="0%" stop-color="#9ad4ff" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#9ad4ff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="900" fill="url(#void)"/>
+
+  <!-- Incoming crisp white light beam -->
+  <polygon points="0,380 355,435 355,455 0,410" fill="url(#rayWhite)"/>
+
+  <!-- Dispersed spectral beams -->
+  <polygon points="525,415 900,310 900,360 532,435" fill="url(#rayAmber)"/>
+  <polygon points="532,435 900,455 900,520 540,460" fill="url(#rayOrange)"/>
+  <polygon points="540,460 900,605 900,670 546,482" fill="url(#rayCyan)"/>
+
+  <!-- Optical glass prism -->
+  <polygon points="450,240 610,585 290,585" fill="url(#glass)" stroke="#ffffff" stroke-opacity="0.55" stroke-width="1.5"/>
+  <line x1="450" y1="240" x2="480" y2="585" stroke="#ffffff" stroke-opacity="0.2" stroke-width="1"/>
+
+  <!-- Subtle radial measurement ticks -->
+  <circle cx="450" cy="450" r="320" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-dasharray="2 10"/>
+</svg>

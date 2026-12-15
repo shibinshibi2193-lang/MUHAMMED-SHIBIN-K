@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#07080a"/>
+      <stop offset="55%" stop-color="#14151a"/>
+      <stop offset="100%" stop-color="#08080a"/>
+    </linearGradient>
+    <radialGradient id="amber" cx="50%" cy="38%" r="48%">
+      <stop offset="0%" stop-color="#ff8a3d" stop-opacity="0.55"/>
+      <stop offset="40%" stop-color="#e84c22" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0a0a0c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="street" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#191a20" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#050507"/>
+    </linearGradient>
+    <filter id="filmgrain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.075"/></feComponentTransfer>
+    </filter>
+  </defs>
+
+  <!-- Outer gallery mat -->
+  <rect width="800" height="1000" fill="#121214"/>
+  <!-- Poster frame -->
+  <rect x="70" y="60" width="660" height="880" fill="url(#sky)" stroke="#2a2a2e" stroke-width="1"/>
+  <rect x="70" y="60" width="660" height="880" fill="url(#amber)"/>
+
+  <!-- Dramatic spotlight cone -->
+  <polygon points="400,200 150,740 650,740" fill="#ff944d" fill-opacity="0.07"/>
+  <circle cx="400" cy="210" r="14" fill="#ffd2a6"/>
+  <circle cx="400" cy="210" r="46" fill="#ff8533" fill-opacity="0.18"/>
+
+  <!-- Horizon & wet reflection -->
+  <rect x="70" y="720" width="660" height="220" fill="url(#street)"/>
+  <line x1="70" y1="720" x2="730" y2="720" stroke="#ffffff" stroke-opacity="0.14"/>
+
+  <!-- Lone cinematic silhouette -->
+  <g fill="#050507">
+    <circle cx="400" cy="545" r="17"/>
+    <path d="M378,568 Q400,560 422,568 L434,675 L414,675 L410,722 L390,722 L386,675 L366,675 Z"/>
+  </g>
+  <!-- Reflection -->
+  <ellipse cx="400" cy="755" rx="22" ry="60" fill="#ff8a3d" fill-opacity="0.12"/>
+
+  <!-- Editorial poster typography -->
+  <text x="115" y="130" fill="#ffffff" fill-opacity="0.55" font-family="monospace" font-size="13" letter-spacing="4">OFFICIAL SELECTION  //  THEATRICAL KEY ART</text>
+  <text x="685" y="130" text-anchor="end" fill="#e84c22" font-family="monospace" font-size="13" letter-spacing="3">04</text>
+
+  <text x="400" y="340" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-weight="700" font-size="78" letter-spacing="14">NOCTURNE</text>
+  <text x="400" y="378" text-anchor="middle" fill="#ffffff" fill-opacity="0.6" font-family="monospace" font-size="14" letter-spacing="8">EVERY FRAME HOLDS A SILENCE</text>
+
+  <!-- Billing block lines -->
+  <g fill="#ffffff" fill-opacity="0.45" font-family="monospace" font-size="10" letter-spacing="2">
+    <text x="400" y="845" text-anchor="middle">A VISUAL STORYTELLING &amp; FILM PROMOTION SERIES</text>
+    <text x="400" y="868" text-anchor="middle">KEY ART DIRECTION  //  TYPOGRAPHY  //  CINEMATIC GRADING</text>
+  </g>
+  <line x1="160" y1="888" x2="640" y2="888" stroke="#ffffff" stroke-opacity="0.16"/>
+
+  <rect x="70" y="60" width="660" height="880" filter="url(#filmgrain)"/>
+</svg>
